@@ -205,7 +205,7 @@ const About = () => {
                   DOSE Academy was born from a simple, frustrating truth: the gap in ADHD care for teens isn't information. Kids with ADHD know they need to focus. They know they should manage their emotions. The gap is{" "}
                   <span className="text-foreground font-medium">in-the-moment support</span> — tools that activate precisely when the ADHD brain is least able to function.
                 </p>
-                <p>Steev Hodgson, our founder, is an ICF-credentialed ADHD coach who has completed over 1,300 one-on-one coaching sessions. He is also an ADHD adult himself. After years of watching his teenage clients struggle between appointments — flooding with rejection sensitivity, paralyzed by homework, spiraling in the hallway between classes — he created the first version of DOSE himself, because nothing on the market met them where they actually were. Now the team has grown to 8 Proffesionals dedicated to building something meaningful for the ADHD Community.
+                <p>Steev Hodgson, our founder, is an ICF-credentialed ADHD coach who has completed over 1,300 one-on-one coaching sessions. He is also an ADHD adult himself. After years of watching his teenage clients struggle between appointments — flooding with rejection sensitivity, paralyzed by homework, spiraling in the hallway between classes — he created the first version of DOSE himself, because nothing on the market met them where they actually were. Now the team has grown to 8 professionals dedicated to building something meaningful for the ADHD Community.
 
                 </p>
                 <p>

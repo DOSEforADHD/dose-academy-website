@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Check, X, ChevronDown } from "lucide-react";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { Card } from "@/components/ui/card";
@@ -72,8 +72,8 @@ const PricingComparison = () => {
                   </thead>
                   <tbody>
                     {features.map((category, catIndex) => (
-                      <>
-                        <tr key={`cat-${catIndex}`} className="bg-muted/50">
+                      <Fragment key={`cat-${catIndex}`}>
+                        <tr className="bg-muted/50">
                           <td colSpan={4} className="p-4 font-semibold text-foreground">
                             {category.category}
                           </td>
@@ -104,7 +104,7 @@ const PricingComparison = () => {
                             </td>
                           </tr>
                         ))}
-                      </>
+                      </Fragment>
                     ))}
                   </tbody>
                 </table>
